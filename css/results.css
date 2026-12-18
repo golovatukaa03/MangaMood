@@ -1,0 +1,87 @@
+.result-page .mood-icon {
+  display: block;
+  margin: 20px auto;
+}
+
+.mood-description {
+  font-size: 19px;
+  line-height: 1.55;
+  max-width: 600px;
+  margin: 12px auto;
+}
+
+.genre-label {
+  font: 14px/1.5 system-ui, sans-serif;
+  color: #71634e;
+}
+
+/* ---------- Подборки ---------- */
+.recommendations {
+  border-top: 1px solid #b49a73;
+  padding: 22px 0;
+  text-align: left;
+}
+
+.recommendations > h2,
+.recommendations > p {
+  text-align: center;
+}
+
+/* ---------- Карточка произведения ---------- */
+.work-card {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 18px;
+  padding: 18px 0;
+  border-bottom: 1px solid #d5c3a6;
+  align-items: start;
+}
+
+.work-card img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 3px 8px #68503d25;
+}
+
+.work-card p {
+  margin: 6px 0;
+  line-height: 1.45;
+}
+
+.work-title {
+  font-size: 20px;
+  color: #68503d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.work-title:hover {
+  text-decoration: underline;
+}
+
+.original {
+  font-size: 13px;
+  color: #806a51;
+}
+
+.result-page > .cta {
+  margin-top: 20px;
+}
+
+.loading {
+  padding: 24px;
+}
+
+/* ---------- Адаптивность ---------- */
+@media (max-width: 500px) {
+  .work-card {
+    grid-template-columns: 78px 1fr;
+    gap: 12px;
+  }
+
+  .work-title {
+    font-size: 17px;
+  }
+}

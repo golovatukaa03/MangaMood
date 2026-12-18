@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MangaMood</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/quiz.css" />
+    <link rel="stylesheet" href="css/results.css" />
+    <script type="module" src="js/index.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#home">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+            <path d="M32 54 Q19 44 5 48 V25 Q19 22 32 34 Q45 22 59 25 V48 Q45 44 32 54 Z M32 34 V54 M32 34 Q28 20 34 7" />
+            <path fill="#929e88" d="M30 25 Q13 25 15 11 Q29 11 30 25Z M31 19 Q46 19 48 7 Q35 5 31 19Z" />
+            <path fill="#bc929b" d="M34 12 Q25 4 35 1 Q43 6 34 12Z" />
+          </g>
+        </svg>
+        MangaMood
+      </a>
+
+      <button id="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav">☰</button>
+
+      <nav id="nav" hidden>
+        <a href="#home">Главная</a>
+        <a href="#quiz">Пройти тест</a>
+      </nav>
+    </header>
+
+    <main id="app">
+      <p class="placeholder" id="startup">
+        Загрузка MangaMood… Если страница не открывается, запустите проект через Live Server или
+        python -m http.server 8000.
+      </p>
+    </main>
+
+    <noscript>Для работы MangaMood включите JavaScript.</noscript>
+
+    <footer>❦ MangaMood · Истории для твоего настроения</footer>
+  </body>
+</html>
