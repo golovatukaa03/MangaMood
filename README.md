@@ -3,7 +3,7 @@
 Учебное SPA для рекомендаций манги, манхвы и маньхуа по литературному настроению. HTML5, CSS3, JavaScript ES modules, DOM API, Fetch API, SVG. Без фреймворков, аккаунтов и секретных ключей.
 
 ## Запуск
-Распакуйте архив. В терминале из папки с index.html выполните `python -m http.server 8000` (или `python3 -m http.server 8000`), затем откройте http://localhost:8000. Можно использовать Live Server в VS Code. Не открывайте index.html через file://: ES modules требуют HTTP. Для рекомендаций и Marck Script необходим интернет.
+Распакуйте архив. В терминале из папки с index.html выполните `python -m http.server 8000` (или `python3 -m http.server 8000`), затем откройте http://localhost:8000. Можно использовать Live Server в VS Code. Не открывайте index.html через file://: ES modules требуют HTTP. Для рекомендаций и Marck Script необходим интернет.Так же с помощью GitHubPages - https://golovatukaa03.github.io/MangaMood/
 
 ## Структура
 - index.html — шапка, меню, контейнер приложения, подвал.
